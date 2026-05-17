@@ -1,0 +1,1 @@
+/*eslint-disable*/module.exports={messages:JSON.parse("{\"pPoxvg\":[\"مرحبا بكم في لينجوي v6\"]}")};
